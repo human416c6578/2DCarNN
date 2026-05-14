@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cs5ckbp7g8sjk"]
+
+[ext_resource type="Texture2D" uid="uid://cagycub30wroe" path="res://sprites/corner_left.png" id="1_tr31e"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_tr31e"]
+a = Vector2(-8, 0)
+b = Vector2(-16, -104)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_kbnhd"]
+a = Vector2(-264, -416)
+b = Vector2(-200, -296)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_csf58"]
+a = Vector2(-632, -800)
+b = Vector2(-712, -880)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_3kj4v"]
+a = Vector2(-1568, -1704)
+b = Vector2(-1448, -1648)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_nk5t8"]
+a = Vector2(-3040, -3240)
+b = Vector2(-3136, -3248)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_n07be"]
+a = Vector2(-544, -192)
+b = Vector2(-560, -208)
+
+[node name="Curve" type="StaticBody2D" unique_id=157835483]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2094346267]
+rotation = 1.5707964
+texture = ExtResource("1_tr31e")
+
+[node name="Node2D2" type="CollisionShape2D" parent="." unique_id=2058332573]
+position = Vector2(184, 192)
+shape = SubResource("SegmentShape2D_tr31e")
+
+[node name="Node2D3" type="CollisionShape2D" parent="." unique_id=1864554545]
+position = Vector2(368, 384)
+shape = SubResource("SegmentShape2D_kbnhd")
+
+[node name="Node2D4" type="CollisionShape2D" parent="." unique_id=1794165723]
+position = Vector2(736, 768)
+shape = SubResource("SegmentShape2D_csf58")
+
+[node name="Node2D5" type="CollisionShape2D" parent="." unique_id=67598835]
+position = Vector2(1472, 1536)
+shape = SubResource("SegmentShape2D_3kj4v")
+
+[node name="Node2D6" type="CollisionShape2D" parent="." unique_id=1974776417]
+position = Vector2(2944, 3072)
+shape = SubResource("SegmentShape2D_nk5t8")
+
+[node name="Node2D7" type="CollisionShape2D" parent="." unique_id=340466040]
+position = Vector2(368, 384)
+shape = SubResource("SegmentShape2D_n07be")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b70kuimg17qsg"]
+
+[ext_resource type="Texture2D" uid="uid://b2epau50ccqll" path="res://sprites/sets/F1_car_set.png" id="1_7u4s5"]
+[ext_resource type="Script" uid="uid://b7qax7hd1wmfy" path="res://scripts/car.gd" id="1_ys5ts"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7u4s5"]
+size = Vector2(24, 49)
+
+[node name="Car" type="CharacterBody2D" unique_id=848490623 node_paths=PackedStringArray("ray_front", "ray_left", "ray_right", "ray_front_left", "ray_front_right")]
+collision_layer = 2
+script = ExtResource("1_ys5ts")
+ray_front = NodePath("Sensors/RayFront")
+ray_left = NodePath("Sensors/RayLeft")
+ray_right = NodePath("Sensors/RayRight")
+ray_front_left = NodePath("Sensors/RayFrontLeft")
+ray_front_right = NodePath("Sensors/RayFrontRight")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=36578674]
+rotation = 1.5707964
+scale = Vector2(0.2888889, 0.2888889)
+texture = ExtResource("1_7u4s5")
+region_enabled = true
+region_rect = Rect2(20, 8, 84, 177)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=453439113]
+position = Vector2(0, 0.5)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_7u4s5")
+
+[node name="Sensors" type="Node2D" parent="." unique_id=874512333]
+rotation = 1.5707964
+
+[node name="RayFront" type="RayCast2D" parent="Sensors" unique_id=1490987845]
+target_position = Vector2(0, -400)
+
+[node name="RayLeft" type="RayCast2D" parent="Sensors" unique_id=1600968499]
+target_position = Vector2(-200, 0)
+
+[node name="RayRight" type="RayCast2D" parent="Sensors" unique_id=1530251781]
+target_position = Vector2(200, 0)
+
+[node name="RayFrontLeft" type="RayCast2D" parent="Sensors" unique_id=279602376]
+target_position = Vector2(-225, -300)
+
+[node name="RayFrontRight" type="RayCast2D" parent="Sensors" unique_id=1649362147]
+target_position = Vector2(225, -300)

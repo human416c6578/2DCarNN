@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cag6dlbnpolrc"]
+
+[ext_resource type="Script" uid="uid://dw60r8l2v3g01" path="res://scripts/Manager.gd" id="1_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://b70kuimg17qsg" path="res://scenes/Car.tscn" id="1_elqb8"]
+[ext_resource type="Script" uid="uid://cjy2r0vda2s1h" path="res://scripts/UIButtons.gd" id="4_rarhs"]
+
+[node name="Main" type="Node2D" unique_id=1171201157]
+
+[node name="Manager" type="Node2D" parent="." unique_id=339930284]
+position = Vector2(-703, 481)
+rotation = -1.5707964
+script = ExtResource("1_0bbpv")
+car_scene = ExtResource("1_elqb8")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=589554135]
+offset = Vector2(70, 0)
+zoom = Vector2(0.345, 0.345)
+position_smoothing_enabled = true
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=2003351109 node_paths=PackedStringArray("manager")]
+script = ExtResource("4_rarhs")
+manager = NodePath("../Manager")
+
+[node name="Track1Button" type="Button" parent="UI" unique_id=1135377496]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Track1"
+
+[node name="Track2Button" type="Button" parent="UI" unique_id=377293503]
+offset_top = 31.0
+offset_right = 60.0
+offset_bottom = 62.0
+text = "Track2"
+
+[node name="Track3Button" type="Button" parent="UI" unique_id=1164110592]
+offset_top = 64.0
+offset_right = 60.0
+offset_bottom = 95.0
+text = "Track3"
+
+[node name="SaveBrainButton" type="Button" parent="UI" unique_id=1680778119]
+offset_top = 97.0
+offset_right = 172.0
+offset_bottom = 128.0
+text = "Save Neural Network"
+
+[node name="LoadBrainButton" type="Button" parent="UI" unique_id=768017995]
+offset_top = 126.0
+offset_right = 174.0
+offset_bottom = 157.0
+text = "Load Neural Network"

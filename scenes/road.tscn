@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dni6rwhctex5u"]
+
+[ext_resource type="Texture2D" uid="uid://44v1ckqlwydc" path="res://sprites/straight_road.png" id="1_mv8x7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_my2y2"]
+size = Vector2(384, 16)
+
+[node name="Road" type="StaticBody2D" unique_id=1386196463]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1821439661]
+rotation = 1.5707964
+texture = ExtResource("1_mv8x7")
+
+[node name="Node2D2" type="CollisionShape2D" parent="." unique_id=1164503750]
+position = Vector2(0, 184)
+shape = SubResource("RectangleShape2D_my2y2")
+
+[node name="Node2D" type="CollisionShape2D" parent="." unique_id=498569913]
+position = Vector2(0, -184)
+shape = SubResource("RectangleShape2D_my2y2")
